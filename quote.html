@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Request a Quote | Eagle Star Security Solutions LLC</title>
+  <meta name="description" content="Request a quote for armed or unarmed security coverage, training, or CPR certification with Eagle Star Security Solutions LLC in Sumter, SC." />
+
+  <link rel="icon" href="assets/img/logo.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container inner">
+      <div class="left">
+        <a class="toplink" href="tel:+18039611923">📞 (803) 961-1923</a>
+        <span class="dot"></span>
+        <a class="toplink" href="mailto:info@eaglestarsecurity.com">✉️ info@eaglestarsecurity.com</a>
+      </div>
+      <div class="right">
+        <span class="toplink">Fast Quotes • Custom Coverage</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="Eagle Star Security logo"
+             style="width:44px;height:44px;border-radius:14px;border:1px solid rgba(255,255,255,.14);" />
+        <div class="name">
+          <strong>Eagle Star Security</strong>
+          <small>Armed • Unarmed • Training</small>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="training.html">Training</a>
+        <a href="about.html">About</a>
+        <a href="quote.html" class="active">Request a Quote</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn" href="tel:+18039611923">Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Intro -->
+  <section class="section">
+    <div class="container">
+      <span class="badge">🧾 Request a Quote</span>
+      <h1>Get Pricing for Security Coverage or Training</h1>
+      <p class="lead">
+        Tell us what you need and we’ll follow up with a customized plan.
+        For urgent needs, call <a href="tel:+18039611923">(803) 961-1923</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Quote Form -->
+  <section class="section tight">
+    <div class="container">
+      <div class="grid two">
+
+        <!-- Form -->
+        <div class="card">
+          <h2>Quote Request Form</h2>
+          <p>Fill this out and we’ll reach back out to confirm details.</p>
+
+          <form class="form" data-form>
+            <div class="toast" aria-live="polite"></div>
+
+            <div class="field">
+              <label for="qName">Full Name</label>
+              <input id="qName" name="name" type="text" placeholder="Your name" required />
+            </div>
+
+            <div class="grid two">
+              <div class="field">
+                <label for="qPhone">Phone</label>
+                <input id="qPhone" name="phone" type="tel" placeholder="(###) ###-####" required />
+              </div>
+              <div class="field">
+                <label for="qEmail">Email</label>
+                <input id="qEmail" name="email" type="email" placeholder="you@email.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="qService">What are you requesting?</label>
+              <select id="qService" name="service" required>
+                <option value="">Select one</option>
+                <option>Unarmed Security Officers</option>
+                <option>Armed Security Officers</option>
+                <option>Security Training (Safeguard)</option>
+                <option>CPR Training</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="grid two">
+              <div class="field">
+                <label for="qStart">Start Date (optional)</label>
+                <input id="qStart" name="start_date" type="date" />
+              </div>
+              <div class="field">
+                <label for="qDuration">Duration</label>
+                <select id="qDuration" name="duration" required>
+                  <option value="">Select one</option>
+                  <option>One-time / Short-term</option>
+                  <option>Ongoing / Long-term</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid two">
+              <div class="field">
+                <label for="qLocation">Service Location (City/Area)</label>
+                <input id="qLocation" name="location" type="text" placeholder="Ex: Sumter, SC" required />
+              </div>
+              <div class="field">
+                <label for="qHours">Hours Needed</label>
+                <select id="qHours" name="hours" required>
+                  <option value="">Select one</option>
+                  <option>Daytime</option>
+                  <option>Nighttime</option>
+                  <option>24/7 Coverage</option>
+                  <option>Event / Specific Hours</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="qDetails">Details</label>
+              <textarea id="qDetails" name="details" placeholder="Tell us what you need (site type, number of officers, any concerns, training group size, preferred dates, etc.)" required></textarea>
+              <div class="helper">
+                Demo form: it will show a success message but won’t email yet.
+                Next step is connecting to email (Formspree / Netlify Forms / your website host).
+              </div>
+            </div>
+
+            <button class="btn primary" type="submit">Submit Quote Request</button>
+          </form>
+        </div>
+
+        <!-- Info / Contact -->
+        <div class="card">
+          <h2>What Happens Next?</h2>
+          <ul class="list">
+            <li>We review your request</li>
+            <li>We follow up for any missing details</li>
+            <li>We provide pricing and a custom plan</li>
+          </ul>
+
+          <div class="hr"></div>
+
+          <h3>Contact</h3>
+          <p><strong>Owner:</strong> Marcus Montgomery</p>
+          <p><strong>Phone:</strong> <a href="tel:+18039611923">(803) 961-1923</a></p>
+          <p><strong>Address:</strong> 529 Oxford St, Sumter, SC 29150</p>
+
+          <div class="hr"></div>
+
+          <h3>Optional Add-ons (Later)</h3>
+          <ul class="list">
+            <li>Online scheduling / appointments</li>
+            <li>Online payments</li>
+            <li>Social media feed integration</li>
+            <li>Multi-language support</li>
+          </ul>
+
+          <div class="hr"></div>
+
+          <div class="cta">
+            <a class="btn primary" href="contact.html">Contact Page</a>
+            <a class="btn" href="services.html">Services</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Eagle Star Security Solutions LLC • Sumter, SC</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
